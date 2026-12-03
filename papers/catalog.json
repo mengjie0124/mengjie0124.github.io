@@ -1065,6 +1065,17 @@
       "topics": [
         "plumes"
       ]
+    },
+    "10.1029/2011jc007771": {
+      "doi": "10.1029/2011jc007771",
+      "title": "Particulate organic carbon and inherent optical properties during 2008 North Atlantic Bloom Experiment",
+      "published": "2012-06",
+      "venue": "Journal of Geophysical Research: Oceans",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "optics"
+      ]
     }
   },
   "days": {
@@ -1409,8 +1420,15 @@
       ],
       "run_at": "2026-12-02 05:33 CET",
       "errors": []
+    },
+    "2026-12-03": {
+      "items": [
+        "10.1029/2011jc007771"
+      ],
+      "run_at": "2026-12-03 10:07 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-02",
+  "last_success": "2026-12-03",
   "policy_version": "journal-whitelist-v1"
 }
