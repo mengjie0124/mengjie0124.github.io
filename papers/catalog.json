@@ -1076,6 +1076,28 @@
       "topics": [
         "optics"
       ]
+    },
+    "10.1029/2025jc023888": {
+      "doi": "10.1029/2025jc023888",
+      "title": "Large‐Scale Water‐Sediment Regulation (Yellow River) Substantially Reshapes Organic Carbon Mineralization Pathways and Benthic Fluxes in Sediment of a River‐Dominated Sea (Bohai Sea)",
+      "published": "2026-09",
+      "venue": "Journal of Geophysical Research: Oceans",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
+    },
+    "10.1002/2013jg002544": {
+      "doi": "10.1002/2013jg002544",
+      "title": "Carbon dioxide and methane emissions from an artificially drained coastal wetland during a flood: Implications for wetland global warming potential",
+      "published": "2014-08",
+      "venue": "Journal of Geophysical Research: Biogeosciences",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1427,8 +1449,16 @@
       ],
       "run_at": "2026-12-03 10:07 CET",
       "errors": []
+    },
+    "2026-12-04": {
+      "items": [
+        "10.1029/2025jc023888",
+        "10.1002/2013jg002544"
+      ],
+      "run_at": "2026-12-04 16:59 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-03",
+  "last_success": "2026-12-04",
   "policy_version": "journal-whitelist-v1"
 }
