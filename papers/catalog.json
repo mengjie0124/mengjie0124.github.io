@@ -1457,8 +1457,13 @@
       ],
       "run_at": "2026-12-04 16:59 CET",
       "errors": []
+    },
+    "2026-12-05": {
+      "items": [],
+      "run_at": "2026-12-05 17:24 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-04",
+  "last_success": "2026-12-05",
   "policy_version": "journal-whitelist-v1"
 }
