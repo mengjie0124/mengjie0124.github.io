@@ -1109,6 +1109,28 @@
       "topics": [
         "plumes"
       ]
+    },
+    "10.1029/2026jc024969": {
+      "doi": "10.1029/2026jc024969",
+      "title": "Distinct Structural Trajectories of Dissolved Organic Matter Across the Yangtze River Estuary",
+      "published": "2026-10-30",
+      "venue": "Journal of Geophysical Research: Oceans",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
+    },
+    "10.1029/2012jg001986": {
+      "doi": "10.1029/2012jg001986",
+      "title": "Examining organic carbon transport by the Orinoco River using SeaWiFS imagery",
+      "published": "2012-08-18",
+      "venue": "Journal of Geophysical Research: Biogeosciences",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1480,8 +1502,16 @@
       ],
       "run_at": "2026-12-06 17:25 CET",
       "errors": []
+    },
+    "2026-12-07": {
+      "items": [
+        "10.1029/2026jc024969",
+        "10.1029/2012jg001986"
+      ],
+      "run_at": "2026-12-07 21:48 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-06",
+  "last_success": "2026-12-07",
   "policy_version": "journal-whitelist-v1"
 }
