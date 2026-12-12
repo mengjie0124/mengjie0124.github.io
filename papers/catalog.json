@@ -1165,6 +1165,28 @@
       "topics": [
         "plumes"
       ]
+    },
+    "10.1002/lom3.10320": {
+      "doi": "10.1002/lom3.10320",
+      "title": "A blended inherent optical property algorithm for global satellite ocean color observations",
+      "published": "2019-05-28",
+      "venue": "Limnology and Oceanography: Methods",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "optics"
+      ]
+    },
+    "10.1029/2012gl053356": {
+      "doi": "10.1029/2012gl053356",
+      "title": "Impact of diatom‐diazotroph associations on carbon export in the Amazon River plume",
+      "published": "2012-09",
+      "venue": "Geophysical Research Letters",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1569,8 +1591,16 @@
       "items": [],
       "run_at": "2026-12-12 01:33 CET",
       "errors": []
+    },
+    "2026-12-13": {
+      "items": [
+        "10.1002/lom3.10320",
+        "10.1029/2012gl053356"
+      ],
+      "run_at": "2026-12-13 00:09 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-12",
+  "last_success": "2026-12-13",
   "policy_version": "journal-whitelist-v1"
 }
