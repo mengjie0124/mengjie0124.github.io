@@ -1187,6 +1187,17 @@
       "topics": [
         "plumes"
       ]
+    },
+    "10.4319/lo.2010.55.4.1467": {
+      "doi": "10.4319/lo.2010.55.4.1467",
+      "title": "Illuminated darkness: Molecular signatures of Congo River dissolved organic matter and its photochemical alteration as revealed by ultrahigh precision mass spectrometry",
+      "published": "2010-05-16",
+      "venue": "Limnology and Oceanography",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1595,9 +1606,10 @@
     "2026-12-13": {
       "items": [
         "10.1002/lom3.10320",
-        "10.1029/2012gl053356"
+        "10.1029/2012gl053356",
+        "10.4319/lo.2010.55.4.1467"
       ],
-      "run_at": "2026-12-13 00:09 CET",
+      "run_at": "2026-12-13 23:54 CET",
       "errors": []
     }
   },
