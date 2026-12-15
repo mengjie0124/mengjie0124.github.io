@@ -1198,6 +1198,28 @@
       "topics": [
         "plumes"
       ]
+    },
+    "10.1029/2025gl119769": {
+      "doi": "10.1029/2025gl119769",
+      "title": "Variable Flood Discharge Constrains Autochthonous Organic Carbon Preservation in Deltas: Insights From Physical Experiments",
+      "published": "2026-01-30",
+      "venue": "Geophysical Research Letters",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
+    },
+    "10.4319/lo.2003.48.3.0957": {
+      "doi": "10.4319/lo.2003.48.3.0957",
+      "title": "A carbon isotope method to quantify groundwater discharge at the land‐sea interface",
+      "published": "2003-05",
+      "venue": "Limnology and Oceanography",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1611,8 +1633,16 @@
       ],
       "run_at": "2026-12-13 23:54 CET",
       "errors": []
+    },
+    "2026-12-15": {
+      "items": [
+        "10.1029/2025gl119769",
+        "10.4319/lo.2003.48.3.0957"
+      ],
+      "run_at": "2026-12-15 04:43 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-13",
+  "last_success": "2026-12-15",
   "policy_version": "journal-whitelist-v1"
 }
