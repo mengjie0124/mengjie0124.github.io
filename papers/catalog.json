@@ -1220,6 +1220,17 @@
       "topics": [
         "plumes"
       ]
+    },
+    "10.1029/2006jc003664": {
+      "doi": "10.1029/2006jc003664",
+      "title": "A climatology of the northern Adriatic Sea's response to bora and river forcing",
+      "published": "2007-03",
+      "venue": "Journal of Geophysical Research: Oceans",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1641,8 +1652,15 @@
       ],
       "run_at": "2026-12-15 04:43 CET",
       "errors": []
+    },
+    "2026-12-16": {
+      "items": [
+        "10.1029/2006jc003664"
+      ],
+      "run_at": "2026-12-16 03:58 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-15",
+  "last_success": "2026-12-16",
   "policy_version": "journal-whitelist-v1"
 }
