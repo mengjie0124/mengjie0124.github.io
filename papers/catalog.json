@@ -1242,6 +1242,17 @@
       "topics": [
         "validation"
       ]
+    },
+    "10.4319/lo.2012.57.1.0001": {
+      "doi": "10.4319/lo.2012.57.1.0001",
+      "title": "Carbon dynamics and community production in the Mississippi River plume",
+      "published": "2011-11-22",
+      "venue": "Limnology and Oceanography",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1687,8 +1698,15 @@
       "items": [],
       "run_at": "2026-12-19 14:17 CET",
       "errors": []
+    },
+    "2026-12-20": {
+      "items": [
+        "10.4319/lo.2012.57.1.0001"
+      ],
+      "run_at": "2026-12-20 14:26 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-19",
+  "last_success": "2026-12-20",
   "policy_version": "journal-whitelist-v1"
 }
