@@ -1323,6 +1323,17 @@
         "validation",
         "plumes"
       ]
+    },
+    "10.1029/2006gl025754": {
+      "doi": "10.1029/2006gl025754",
+      "title": "Snowmelt dominance of dissolved organic carbon in high‐latitude watersheds: Implications for characterization and flux of river DOC",
+      "published": "2006-05",
+      "venue": "Geophysical Research Letters",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
     }
   },
   "days": {
@@ -1808,8 +1819,15 @@
       "items": [],
       "run_at": "2026-12-25 15:49 CET",
       "errors": []
+    },
+    "2026-12-26": {
+      "items": [
+        "10.1029/2006gl025754"
+      ],
+      "run_at": "2026-12-26 15:14 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-25",
+  "last_success": "2026-12-26",
   "policy_version": "journal-whitelist-v1"
 }
