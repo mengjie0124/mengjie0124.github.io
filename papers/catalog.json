@@ -1831,8 +1831,13 @@
       "items": [],
       "run_at": "2026-12-27 15:37 CET",
       "errors": []
+    },
+    "2026-12-28": {
+      "items": [],
+      "run_at": "2026-12-28 18:53 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-27",
+  "last_success": "2026-12-28",
   "policy_version": "journal-whitelist-v1"
 }
