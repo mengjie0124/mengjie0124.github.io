@@ -1356,6 +1356,39 @@
       "topics": [
         "plumes"
       ]
+    },
+    "10.3389/fmars.2024.1359563": {
+      "doi": "10.3389/fmars.2024.1359563",
+      "title": "Bioavailability and remineralization rates of sediment-derived dissolved organic carbon from a Baltic Sea depositional area",
+      "published": "2024-04-08",
+      "venue": "Frontiers in Marine Science",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "datasets"
+      ]
+    },
+    "10.1029/2023jg007601": {
+      "doi": "10.1029/2023jg007601",
+      "title": "Transitions in Dissolved Organic Phosphorus and Dissolved Organic Carbon Across a Freshwater Estuary Gradient",
+      "published": "2023-11",
+      "venue": "Journal of Geophysical Research: Biogeosciences",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "plumes"
+      ]
+    },
+    "10.1029/2000jc000514": {
+      "doi": "10.1029/2000jc000514",
+      "title": "Calculation of UV attenuation and colored dissolved organic matter absorption spectra from measurements of ocean color",
+      "published": "2003-09",
+      "venue": "Journal of Geophysical Research: Oceans",
+      "source": "Crossref",
+      "kind": "Paper",
+      "topics": [
+        "optics"
+      ]
     }
   },
   "days": {
@@ -1871,8 +1904,17 @@
       ],
       "run_at": "2026-12-30 16:14 CET",
       "errors": []
+    },
+    "2026-12-31": {
+      "items": [
+        "10.3389/fmars.2024.1359563",
+        "10.1029/2023jg007601",
+        "10.1029/2000jc000514"
+      ],
+      "run_at": "2026-12-31 16:20 CET",
+      "errors": []
     }
   },
-  "last_success": "2026-12-30",
+  "last_success": "2026-12-31",
   "policy_version": "journal-whitelist-v1"
 }
